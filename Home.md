@@ -5,6 +5,9 @@ Welcome to the NanoPyx wiki!
 
 ## What is the NanoPyx 🔬 Library?
 
+<a href="https://www.youtube.com/watch?v=iAdgusBAU0Q"><img width="423" alt="image" src="https://github.com/HenriquesLab/NanoPyx/assets/7071808/4403d895-76a8-4050-bfd7-9317516a8f3e">
+
+
 NanoPyx is a library specialized in the analysis of light microscopy and super-resolution data.
 It is a successor to [NanoJ](https://github.com/HenriquesLab/NanoJ-Core), which is a Java library for the analysis of super-resolution microscopy data.
 
