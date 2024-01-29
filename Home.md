@@ -1,7 +1,4 @@
-Welcome to the NanoPyx wiki!
-
-![image](https://github.com/HenriquesLab/NanoPyx/assets/7071808/ef7aa814-16ba-4947-a69f-1f096d70370e)
-
+# Welcome to the NanoPyx wiki!
 
 ## What is the NanoPyx 🔬 Library?
 
@@ -14,8 +11,10 @@ It is a successor to [NanoJ](https://github.com/HenriquesLab/NanoJ-Core), which 
 NanoPyx focuses on performance, by heavily exploiting cython aided multiprocessing and simplicity. It implements methods for the bioimage analysis field, with a special emphasis on those developed by the [Henriques Laboratory](https://henriqueslab.github.io/).
 It will be distributed as a Python Library and also as [Codeless Jupyter Notebooks](https://github.com/HenriquesLab/NanoPyx#codeless-jupyter-notebooks-available), that can be run locally or on Google Colab, and as a [napari plugin](https://github.com/HenriquesLab/NanoPyx#napari-plugin).
 
-Currently it implements the following approaches:
-- A reimplementation of the NanoJ image registration, SRRF and Super Resolution metrics
-- More to come soon™
+## Currently implemented methods
 
-if you found this work useful, please cite: [![DOI](https://zenodo.org/badge/505388398.svg)](https://zenodo.org/badge/latestdoi/505388398)
+Check the [methods](https://github.com/HenriquesLab/NanoPyx/wiki/1.-Methods) section of the wiki to learn about currently implemented methods.
+
+## Citing
+
+If you found this work useful, please cite: [preprint](https://www.biorxiv.org/content/10.1101/2023.08.13.553080v1) and  [![DOI](https://zenodo.org/badge/505388398.svg)](https://zenodo.org/badge/latestdoi/505388398)
