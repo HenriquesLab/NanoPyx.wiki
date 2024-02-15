@@ -15,6 +15,10 @@ It will be distributed as a Python Library and also as [Codeless Jupyter Noteboo
 
 Check the [methods](https://github.com/HenriquesLab/NanoPyx/wiki/1.-Methods) section of the wiki to learn about currently implemented methods.
 
+## Video tutorials
+
+Check out our YouTube playlist of NanoPyx video tutorials [here](https://www.youtube.com/playlist?list=PLk5I3_KOhE7sdP2OBfD9ewoXm1cXon88R)!
+
 ## Citing
 
 If you found this work useful, please cite: [preprint](https://www.biorxiv.org/content/10.1101/2023.08.13.553080v1) and  [![DOI](https://zenodo.org/badge/505388398.svg)](https://zenodo.org/badge/latestdoi/505388398)
