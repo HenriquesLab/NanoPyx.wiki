@@ -10,7 +10,6 @@ It is a successor to [NanoJ](https://github.com/HenriquesLab/NanoJ-Core), which 
 
 NanoPyx focuses on performance, by being built on top of an adaptive performance system - the Liquid Engine - that picks the fastest way of running any image analysis task for each user's computer. It implements methods for the bioimage analysis field, with a special emphasis on those developed by the [Henriques Laboratory](https://henriqueslab.github.io/).
 It will be distributed as a Python Library and also as [Codeless Jupyter Notebooks](https://github.com/HenriquesLab/NanoPyx#codeless-jupyter-notebooks-available), that can be run locally or on Google Colab, and as a [napari plugin](https://github.com/HenriquesLab/NanoPyx#napari-plugin).
-![nanopyx_visualabstract_white](https://github.com/HenriquesLab/NanoPyx/assets/108281775/41b3f5f4-3b8b-45cc-b9db-41f54b0a978c)
 
 
 ## Currently implemented methods
