@@ -24,4 +24,6 @@ Check out our YouTube playlist of NanoPyx video tutorials [here](https://www.you
 
 ## Citing
 
-If you found this work useful, please cite: [preprint](https://www.biorxiv.org/content/10.1101/2023.08.13.553080v1) and  [![DOI](https://zenodo.org/badge/505388398.svg)](https://zenodo.org/badge/latestdoi/505388398)
+If you found this work useful, please cite our [publication].
+
+[publication]: https://doi.org/10.1038/s41592-024-02562-6
